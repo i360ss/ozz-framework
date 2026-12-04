@@ -9,4 +9,4 @@ Application skeleton and full framework package built on `ozz/core`.
 ## Installation
 
 ```bash
-composer require ozz/framework
+composer create-project ozz/framework
