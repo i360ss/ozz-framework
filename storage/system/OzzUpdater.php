@@ -3,7 +3,6 @@ class OzzUpdater {
   use \Ozz\Core\system\log\Ozz_log_data;
 
   protected $package = 'ozz/core';
-  protected $composer = BASE_DIR.'composer.phar';
   protected $logs = [];
 
   protected function log($message, $type = 'info') {
